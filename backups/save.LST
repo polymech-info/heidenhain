@@ -1,0 +1,51 @@
+TNC BACKUP Scan Protocol - Version 1.0
+[DATE]
+Fri May 15 13:12:38 2026
+[PATH]
+TNC:\
+[SCANLIST]
+TNC:\COMP-YZ.H                                                               756  2015/01/14;02:46:59
+TNC:\DBB-XY.H                                                                890  2015/01/23;01:54:06
+TNC:\DBB-XZ.H                                                                406  2015/01/23;01:54:11
+TNC:\DBB-YZ.H                                                                406  2015/01/23;01:54:16
+TNC:\FULL-TEST.H                                                            3652  2015/01/14;02:46:59
+TNC:\LASER-X.H                                                               932  2015/01/23;01:54:32
+TNC:\LASER-Y.H                                                               932  2015/01/23;01:54:48
+TNC:\LASER-Z.H                                                               932  2015/01/23;01:55:02
+TNC:\NAS.H                                                                  1074  2015/01/14;02:46:59
+TNC:\QC_Finishing.I                                                      2405158  2015/01/14;02:47:00
+TNC:\S_RUN-IN.H                                                              904  2014/04/07;16:30:32
+TNC:\START-UP.H                                                              914  2014/04/07;16:33:10
+TNC:\TEST-SUB.H                                                              228  2015/01/14;02:47:00
+TNC:\TNC.SYS                                                                 241  2015/01/14;02:47:00
+TNC:\herosdiagnose.txt                                                     29549  2021/06/09;15:36:09
+TNC:\TOOL.T                                                               312012  2026/04/13;06:03:37
+TNC:\TOOL_P.TCH                                                             2212  2026/03/28;05:48:18
+TNC:\PRESET.PR                                                               716  2026/04/13;06:01:20
+TNC:\PRESET2.PR                                                               12  2015/01/14;02:49:20
+TNC:\PRESET3.PR                                                               12  2015/01/14;02:49:20
+TNC:\$MDI.H                                                                 1196  2025/11/10;01:47:59
+TNC:\111.h                                                                    80  2015/01/24;06:04:37
+TNC:\%TCHPRNT.A                                                               55  2025/08/15;05:25:05
+TNC:\scrdump.png                                                           25753  2016/02/18;08:06:55
+TNC:\scrdump1.png                                                          39732  2016/02/23;07:11:55
+TNC:\scrdump2.png                                                          39732  2016/02/23;07:11:55
+TNC:\scrdump3.png                                                          48318  2016/02/23;07:11:55
+TNC:\scrdump4.png                                                          36929  2016/04/08;14:36:27
+TNC:\scrdump5.png                                                          36929  2016/04/08;14:36:27
+TNC:\scrdump6.png                                                          39415  2016/04/25;07:11:21
+TNC:\scrdump7.png                                                          34945  2016/10/13;08:26:25
+TNC:\$MDI.I                                                                   80  2021/05/25;13:13:19
+TNC:\scrdump8.png                                                          29547  2021/06/03;20:29:27
+TNC:\scrdump9.png                                                          31382  2022/05/07;12:00:49
+TNC:\scrdump10.png                                                         38708  2022/05/07;12:00:51
+TNC:\scrdump11.png                                                         42413  2022/05/07;12:00:51
+TNC:\scrdump12.png                                                         47143  2022/05/07;12:00:51
+TNC:\scrdump13.png                                                         53507  2022/05/07;12:00:51
+TNC:\scrdump14.png                                                         99568  2023/10/02;04:17:40
+TNC:\scrdump15.png                                                         99568  2023/10/02;04:17:40
+TNC:\scrdump16.png                                                        107139  2023/10/02;04:17:40
+[NUMBER OF FILES]
+41 Files
+[SIZE]
+3614077 Byte

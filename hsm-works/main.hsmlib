@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml-stylesheet type='text/xsl' href='tool-library.xsl'?>
+<!--Use a standards compliant web browser to view this file-->
+<tool-library xmlns="http://www.hsmworks.com/xml/2004/cnc/tool-library" version="1.0" guid="{7bdad330-beb5-4443-99db-5d4fc899a7c5}">
+    <tool version="1.1" type="drill" unit="millimeters" guid="{0df7b368-c75f-48aa-be6f-761f94fad051}">
+        <nc number="7" diameter-offset="7" length-offset="7" turret="0" break-control="0" manual-tool-change="0"/>
+        <coolant mode="disabled"/>
+        <material name="unspecified"/>
+        <body diameter="5" taper-angle="118" flute-length="50" shoulder-length="50" shaft-diameter="5" body-length="52.54" overall-length="55.08" number-of-flutes="1" thread-pitch="0"/>
+        <holder description="Maritool CAT40-APU13 Drill Chuck" comment="Maritool CAT40-APU13" vendor="Maritool" product-id="CAT40-APU13">
+            <section diameter="13.462" length="0"/>
+            <section diameter="22.86" length="12.7"/>
+            <section diameter="38.1" length="0"/>
+            <section diameter="49.2999" length="20"/>
+            <section diameter="49.2999" length="4.96"/>
+            <section diameter="50.5" length="0.5999988"/>
+            <section diameter="50.5" length="22.15"/>
+            <section diameter="47.9999" length="1.25"/>
+            <section diameter="47.9999" length="16.5"/>
+            <section diameter="38.1" length="0"/>
+            <section diameter="38.1" length="3.5"/>
+            <section diameter="62.0268" length="0"/>
+            <section diameter="63.5508" length="0.762"/>
+            <section diameter="63.5508" length="3.683"/>
+            <section diameter="56.261" length="2.0066"/>
+            <section diameter="56.261" length="2.9972"/>
+            <section diameter="63.5508" length="2.0066"/>
+            <section diameter="63.5508" length="3.6322"/>
+            <section diameter="62.0268" length="0.762"/>
+            <section diameter="44.45" length="0"/>
+            <section diameter="44.45" length="3.175"/>
+        </holder>
+        <motion spindle-rpm="5820" ramp-spindle-rpm="5820" clockwise="yes" feed-mode="per-minute" cutting-feedrate="0" entry-feedrate="0" exit-feedrate="0" plunge-feedrate="728" ramp-feedrate="0" retract-feedrate="1000"/>
+    </tool>
+</tool-library>
