@@ -1,0 +1,65 @@
+0  BEGIN PGM contour-u-right MM 
+1  BLK FORM 0.1 Z  X+0  Y-575  Z-15
+2  BLK FORM 0.2  X+575  Y+0  Z+0
+3  ;-------------------------------------
+4  ;Tools
+5  ;  #27 D=14 - ZMIN=-9.85 - ZMAX=+15 - flat end mill
+6  ;-------------------------------------
+7  ;
+8  * - 2D Contour2 (2)
+9  M5
+10 TOOL CALL 27 Z S5000
+11 L M140 MB MAX
+12 M3
+13 L  X-1.4  Y+11.5 R0 FMAX
+14 L  Z+15 R0 FMAX
+15 M8
+16 CYCL DEF 32.0 TOLERANCE
+17 CYCL DEF 32.1
+18 L  Z+5 FMAX
+19 L  Z-8.45 F333
+20 CC  Y+10.1  Z-8.45
+21 CP IPA-90 DR- F1000
+22 L  Y+8.7  Z-9.85
+23 CC  X+0  Y+8.7
+24 CP IPA+90 DR+
+25 L  X+575  Y+7.3
+26 CC  X+575  Y+0
+27 CP IPA-90 DR-
+28 L  X+582.3  Y-575
+29 CC  X+575  Y-575
+30 CP IPA-90 DR-
+31 L  X+15  Y-582.3
+32 L  X+0
+33 CC  X+0  Y-583.7
+34 CP IPA+90 DR+
+35 L  X-1.4  Y-585.1
+36 CC  Y-585.1  Z-8.45
+37 CP IPA-90 DR-
+38 L  Y-586.5  Z+5 FMAX
+39 L  Y+11.2 FMAX
+40 L  Z-8.45 F333
+41 CC  Y+9.8  Z-8.45
+42 CP IPA-90 DR- F1000
+43 L  Y+8.4  Z-9.85
+44 CC  X+0  Y+8.4
+45 CP IPA+90 DR+
+46 L  X+575  Y+7
+47 CC  X+575  Y+0
+48 CP IPA-90 DR-
+49 L  X+582  Y-575
+50 CC  X+575  Y-575
+51 CP IPA-90 DR-
+52 L  X+15  Y-582
+53 L  X+0
+54 CC  X+0  Y-583.4
+55 CP IPA+90 DR+
+56 L  X-1.4  Y-584.8
+57 CC  Y-584.8  Z-8.45
+58 CP IPA-90 DR-
+59 L  Y-586.2  Z+15 FMAX
+60 M9
+61 M5
+62 L M140 MB MAX
+63 M30
+64 END PGM contour-u-right MM 

@@ -1,0 +1,35 @@
+0  BEGIN PGM probe-wcs-1 MM 
+1  BLK FORM 0.1 Z  X+0  Y-60  Z-20
+2  BLK FORM 0.2  X+490  Y+0  Z+0
+3  ;-------------------------------------
+4  ;T100 D=+6 CR=+3 - ZMIN=+0 - probe
+5  ;-------------------------------------
+6  TOOL CALL  Z ;SET TOOL AXIS FOR M140
+7  L M140 MB MAX
+8  ;-------------------------------------
+9  * - Probe WCS1 (4)
+10 TOOL CALL 100 Z S50
+11 L M140 MB MAX
+12 LBL 1
+13 CYCL DEF 247 DATUM SETTING ~
+    Q339=+1    ;DATUM NUMBER
+14 LBL 0
+15 L  X+29.893  Y-13.492 R0 FMAX
+16 L  Z+55 R0 FMAX
+17 CYCL DEF 32.0 TOLERANCE
+18 CYCL DEF 32.1
+19 TCH PROBE 417 DATUM IN TS AXIS ~
+    Q263=+29.893 ;1ST POINT 1ST AXIS ~
+    Q264=-13.492 ;1ST POINT 2ND AXIS ~
+    Q294=+0    ;1ST POINT 3RD AXIS ~
+    Q320=+12   ;SET-UP CLEARANCE ~
+    Q260=+5    ;CLEARANCE HEIGHT ~
+    Q305=+1    ;NUMBER IN TABLE ~
+    Q333=+0    ;DATUM ~
+    Q303=+1    ;MEAS. VALUE TRANSFER
+20 L  Z+55 FMAX
+21 CALL LBL 1 ;DATUM
+22 M5
+23 L M140 MB MAX
+24 M30
+25 END PGM probe-wcs-1 MM 

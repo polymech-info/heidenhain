@@ -8,6 +8,11 @@ iTNC530 Files
 
 
 
+\[Simulator](https://polymech.info/apps/heidenhain-simulator/) | \[Source Simulator](https://github.com/polymech-info/heidenhain-simulator/tree/main/sim-app)
+
+
+
+
 On a Heidenhain iTNC 530, MOD code numbers split into standard Heidenhain system codes (fixed across controls) and machine-builder (OEM) codes (set by the manufacturer for tool changers, pallet changers, and machine-specific maintenance). \[1] (https://industrialmonitordirect.com/blogs/knowledgebase/heidenhain-tnc-530-codes-machine-specific-not-universal), \[2] (https://cnc-master.xyz/en/academy/controls/heidenhain/code-numbers/), \[3] (https://www.manualslib.com/manual/1499448/Heidenhain-Itnc-530-Hsci.html?page=1265)
 
 
@@ -81,8 +86,4 @@ Because Heidenhain does not standardize tool-changer logic, OEMs define their ow
 &#x09;• 727680 — Reported on Reddit by a single user as a recovery/service code used during an iTNC 530 tool-changer hang. \[1] (https://www.reddit.com/r/Heidenhain/comments/14umzgl/code\_to\_recover\_tool\_changer/)
 
 Tip: If your machine shows a HELP list after MOD -> HELP, rely on the exact descriptions shown on your screen—even within the same brand, different PLC software releases can map OEM codes differently. \[1] (https://industrialmonitordirect.com/blogs/knowledgebase/configuring-heidenhain-itnc-530-mod-access-codes-safely), \[2] (https://industrialmonitordirect.com/blogs/knowledgebase/heidenhain-tnc-530-codes-machine-specific-not-universal)
-
-
-
-
 

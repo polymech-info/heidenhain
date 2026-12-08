@@ -1,0 +1,57 @@
+0  BEGIN PGM contours MM 
+1  BLK FORM 0.1 Z  X+0  Y-200  Z-30
+2  BLK FORM 0.2  X+225  Y+0  Z+0
+3  ;-------------------------------------
+4  ;T27 D=+14 CR=+0 - ZMIN=-32 - flat end mill
+5  ;-------------------------------------
+6  TOOL CALL  Z ;SET TOOL AXIS FOR M140
+7  L M140 MB MAX
+8  ;-------------------------------------
+9  * - 2D Contour4 (23)
+10 TOOL CALL 27 Z S9702
+11 L M140 MB MAX
+12 M3
+13 L  X-24.8  Y+1.4 R0 FMAX
+14 L  Z+15 R0 FMAX
+15 M8
+16 CYCL DEF 32.0 TOLERANCE
+17 CYCL DEF 32.1
+18 L  Z+5 FMAX
+19 L  Z-14.6 F1069
+20 CC  X-23.4  Z-14.6
+21 CP IPA-90 DR- F3206
+22 L  X-8.4  Z-16
+23 CC  X-8.4  Y+0
+24 CP IPA-90 DR-
+25 L  X-7  Y-200
+26 L  X-24.8  Y-201.4
+27 L  Z-30.6 F1069
+28 CC  X-23.4  Z-30.6
+29 CP IPA-90 DR- F3206
+30 L  X-8.4  Z-32
+31 CC  X-8.4  Y-200
+32 CP IPA+90 DR+
+33 L  X-7  Y+0
+34 L  Z+5 FMAX
+35 L  X+249.8  Y+1.4 FMAX
+36 L  Z-14.6 F1069
+37 CC  X+248.4  Z-14.6
+38 CP IPA+90 DR+ F3206
+39 L  X+233.4  Z-16
+40 CC  X+233.4  Y+0
+41 CP IPA+90 DR+
+42 L  X+232  Y-200
+43 L  X+249.8  Y-201.4
+44 L  Z-30.6 F1069
+45 CC  X+248.4  Z-30.6
+46 CP IPA+90 DR+ F3206
+47 L  X+233.4  Z-32
+48 CC  X+233.4  Y-200
+49 CP IPA-90 DR-
+50 L  X+232  Y+0
+51 L  Z+15 FMAX
+52 M9
+53 M5
+54 L M140 MB MAX
+55 M30
+56 END PGM contours MM 

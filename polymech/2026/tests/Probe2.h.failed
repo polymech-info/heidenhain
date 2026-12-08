@@ -1,0 +1,20 @@
+0 BEGIN PGM Probe2 MM
+1 BLK FORM 0.1 Z X+0 Y+0 Z-27
+2 BLK FORM 0.2 X+132.33 Y+96 Z+0
+3 ;-------------------------------------
+4 ;Machine
+5 ;  description: eumach
+6 ;T100 D=+6 CR=+3 - ZMIN=+0 - probe
+7 ;-------------------------------------
+8 TOOL CALL Z ;SET TOOL AXIS FOR M140
+9 L M140 MB MAX
+10 ;-------------------------------------
+11 * - Probe2
+12 TOOL CALL 100 Z S50
+13 ;Renishaw OMP40-2 6mm x 50mm - Haas
+14 L M140 MB MAX
+15 L X+51.5 Y+48 R0 FMAX
+16 L Z+155 R0 FMAX
+17 CYCL DEF 32.0 TOLERANCE
+18 CYCL DEF 32.1
+!Error: Failed to post data. See log for details.
